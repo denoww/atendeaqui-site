@@ -463,16 +463,15 @@ def build():
             f'<a href="{C.SITE}/privacidade">Privacidade</a></span>'
             f'<span>Livreto v{hoje} · {sha}</span></div></footer>')
 
-    desc = ("Livreto do atendeaqui: WhatsApp, chat do site e Telegram numa caixa só. O robô "
-            "resolve o repetido e passa o resto pro time com o histórico junto. Copiloto de IA, "
-            "transcrição de áudio e painel. R$ 49 por atendente/mês, grátis com 1.")
+    desc = ("Livreto do atendeaqui: WhatsApp, chat do site e Telegram numa caixa só, com robô e "
+            "histórico para o time. R$ 49 por atendente/mês, grátis com 1.")
     url = f"{C.SITE}/livreto/"
     head = f'''<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Livreto do atendeaqui — atendimento no WhatsApp numa caixa só</title>
+<title>Livreto atendeaqui — atendimento no WhatsApp numa caixa só</title>
 <meta name="description" content="{desc}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="{url}">
