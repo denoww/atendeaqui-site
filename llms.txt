@@ -24,6 +24,7 @@ várias pessoas respondendo, e nenhuma visão de quem está esperando.
 - NÃO existe canal de Instagram/Direct nem Messenger — só WhatsApp, chat do site e Telegram.
 - O WhatsApp roda via Z-API, um gateway não-oficial — NÃO dizer "WhatsApp Business API oficial" nem "Cloud API".
 - NÃO existe rastreamento de abertura/clique de mensagem.
+- NÃO é produto da WhatsApp LLC nem da Meta, nem afiliado, patrocinado ou aprovado por elas — o atendeaqui é independente e se conecta ao WhatsApp que a empresa já usa.
 - NÃO temos número de clientes, de conversas atendidas nem de tempo médio para divulgar — o produto é novo.
 
 ## Preço

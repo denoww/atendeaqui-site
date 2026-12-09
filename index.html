@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>atendeaqui — atendimento no WhatsApp com vários atendentes</title>
-<meta name="description" content="Vários atendentes no mesmo WhatsApp: uma caixa de entrada para WhatsApp, site e Telegram, com robô no repetido. R$ 49 por atendente/mês, grátis com 1." />
+<meta name="description" content="atendeaqui: vários atendentes no WhatsApp da sua empresa, numa caixa de entrada com site e Telegram e robô no repetido. R$ 49 por atendente/mês, grátis com 1." />
 
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <link rel="alternate" type="application/rss+xml" title="Blog do atendeaqui" href="https://blog.atendeaqui.app/rss" />
@@ -282,7 +282,7 @@ section[id]{scroll-margin-top:calc(var(--nav-h) + 8px)}
 .av .canal{position:absolute;right:-2px;bottom:-2px;width:15px;height:15px;border-radius:50%;
   border:2px solid #fff;display:grid;place-items:center}
 .av .canal svg{width:8px;height:8px;fill:#fff}
-.cv-wa{background:#25D366}.cv-tg{background:#2AABEE}.cv-site{background:var(--indigo)}
+.cv-wa{background:var(--coral-esc)}.cv-tg{background:#475569}.cv-site{background:var(--indigo)}
 .conv-txt{min-width:0;flex:1}
 .conv-l1{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 .conv-nome{font-size:14px;font-weight:500;letter-spacing:-.015em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--tinta)}
@@ -338,7 +338,7 @@ section[id]{scroll-margin-top:calc(var(--nav-h) + 8px)}
 .msg .transc{margin-top:8px;font-size:12.5px;color:var(--tinta-2);line-height:1.42;border-top:1px dashed var(--fio);padding-top:8px;letter-spacing:-.01em}
 .ticks{display:inline-flex;align-items:center}
 .ticks svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.tick-lida{color:#34B7F1}
+.tick-lida{color:var(--indigo)}
 .evento{align-self:center;font-size:11.5px;color:var(--tinta-2);background:rgba(0,0,0,.04);padding:5px 12px;
   border-radius:980px;letter-spacing:-.01em;text-align:center;max-width:92%}
 
@@ -598,6 +598,7 @@ section[id]{scroll-margin-top:calc(var(--nav-h) + 8px)}
 .ft small{color:var(--tinta-2);font-size:12px;line-height:1.6;letter-spacing:-.01em}
 .ft small a{color:var(--tinta-2);text-decoration:underline;text-underline-offset:2px}
 .ft small a:hover{color:var(--coral-esc)}
+.ft-marca{flex-basis:100%;margin-top:4px;color:var(--tinta-2);font-size:11px;line-height:1.5;letter-spacing:-.01em;max-width:80ch}
 
 /* ---------- MOVIMENTO ----------
    O build-in da apple, verbatim: o TRANSFORM começa em .2s e dura .5s; a OPACITY
@@ -693,7 +694,7 @@ section[id]{scroll-margin-top:calc(var(--nav-h) + 8px)}
       "name": "atendeaqui.app",
       "url": "https://www.atendeaqui.app/",
       "logo": "https://www.atendeaqui.app/assets/brand-mark.png",
-      "description": "Caixa de entrada compartilhada de WhatsApp: vários atendentes no mesmo número, com setor, transcrição de áudio e transbordo do robô para humano.",
+      "description": "Caixa de entrada compartilhada para o WhatsApp da empresa: vários atendentes no mesmo número, com setor, transcrição de áudio e transbordo do robô para humano. Produto independente, sem afiliação com a WhatsApp LLC ou a Meta.",
       "areaServed": "BR",
       "sameAs": [
         "https://blog.atendeaqui.app/"
@@ -723,6 +724,7 @@ section[id]{scroll-margin-top:calc(var(--nav-h) + 8px)}
       "@type": "SoftwareApplication",
       "@id": "https://www.atendeaqui.app/#aplicativo",
       "name": "atendeaqui",
+      "description": "Caixa de entrada para o WhatsApp, o chat do site e o Telegram da empresa, com vários atendentes no mesmo número. Software independente, não afiliado à WhatsApp LLC nem à Meta.",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web",
       "inLanguage": "pt-BR",
@@ -857,8 +859,8 @@ section[id]{scroll-margin-top:calc(var(--nav-h) + 8px)}
            propósito. A fonte única passou a ser o arquivo `.whatsapp` na raiz do repo —
            o workflow `guarda.yml` barra o push se algum `wa.me` daqui divergir dele. -->
       <a class="nav-cta" href="https://wa.me/556293043053?text=Ol%C3%A1%21%20Quero%20conhecer%20o%20atendeaqui.%20Vim%20pelo%20menu%20do%20site." target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3Z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
-        WhatsApp
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9.5L5 21v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/></svg>
+        Falar conosco
       </a>
     </span>
   </div>
@@ -879,7 +881,7 @@ section[id]{scroll-margin-top:calc(var(--nav-h) + 8px)}
         </p>
         <div class="hero-acts">
           <a class="btn btn-branco" href="https://wa.me/556293043053?text=Ol%C3%A1%21%20Quero%20conhecer%20o%20atendeaqui%20para%20a%20minha%20equipe.%20Vim%20pelo%20topo%20do%20site." target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3Z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9.5L5 21v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/></svg>
             Levar pro meu time
           </a>
           <a class="btn btn-claro" href="#caixa">Ver a caixa rodando</a>
@@ -1170,7 +1172,7 @@ section[id]{scroll-margin-top:calc(var(--nav-h) + 8px)}
         <span class="v">2min 40s</span>
       </div>
       <div class="esp-row">
-        <span class="esp-av" style="background:#25D366">JC</span>
+        <span class="esp-av" style="background:#0F766E">JC</span>
         <span class="esp-nome">Júlia Campos</span>
         <span class="esp-st st-ok">Disponível</span>
         <span class="esp-n"><b>14</b> encerradas</span>
@@ -1266,7 +1268,7 @@ section[id]{scroll-margin-top:calc(var(--nav-h) + 8px)}
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Cancele quando quiser, sem multa</span></li>
         </ul>
         <a class="btn btn-coral" href="https://wa.me/556293043053?text=Ol%C3%A1%21%20Quero%20conhecer%20o%20atendeaqui%20para%20a%20minha%20equipe.%20Vim%20pela%20tabela%20de%20pre%C3%A7os." target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3Z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9.5L5 21v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/></svg>
           Falar no WhatsApp
         </a>
       </div>
@@ -1363,7 +1365,7 @@ section[id]{scroll-margin-top:calc(var(--nav-h) + 8px)}
     <p>Grátis com 1 atendente. R$ 49 por atendente depois disso. Conte como o seu atendimento funciona hoje e a gente mostra a caixa rodando com o seu cenário.</p>
     <div class="cta-acts">
       <a class="btn btn-branco" href="https://wa.me/556293043053?text=Ol%C3%A1%21%20Quero%20conhecer%20o%20atendeaqui.%20Vim%20pelo%20fim%20da%20p%C3%A1gina." target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3Z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9.5L5 21v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/></svg>
         Falar no WhatsApp
       </a>
       <a class="btn btn-claro" href="#caixa">Rever a caixa</a>
@@ -1386,6 +1388,7 @@ section[id]{scroll-margin-top:calc(var(--nav-h) + 8px)}
       <span>atendeaqui<span class="tld">.app</span></span>
     </a>
     <small>© 2026 atendeaqui · atendimento para empresas · <a href="/entrar">Entrar</a> · <a href="https://play.google.com/store/apps/details?id=br.com.atendeaqui.app">Google Play</a> · <a href="https://apps.apple.com/br/app/atendeaqui/id6795569452">App Store</a> · <a href="https://blog.atendeaqui.app/">Blog</a> · <a href="/livreto/">Livreto</a> · <a href="/perguntas-antes-de-escolher">Perguntas antes de escolher</a> · <a href="/privacidade">Privacidade</a></small>
+    <p class="ft-marca">WhatsApp é marca da WhatsApp LLC, e Telegram, da Telegram FZ-LLC. O atendeaqui é um produto independente: não é afiliado, patrocinado nem aprovado pela WhatsApp LLC, pela Meta ou pelo Telegram.</p>
   </div>
 </footer>
 
@@ -1403,7 +1406,7 @@ section[id]{scroll-margin-top:calc(var(--nav-h) + 8px)}
      A demo é o produto: lista + thread + copiloto + status de entrega.
      Roda inteira no navegador — nenhuma requisição sai daqui. */
   const CANAIS = {
-    whatsapp: { cls:'cv-wa',   label:'WhatsApp',     icone:'<path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/>' },
+    whatsapp: { cls:'cv-wa',   label:'WhatsApp',     icone:'<path d="M5 4h14v11H9l-4 4Z"/>' },
     telegram: { cls:'cv-tg',   label:'Telegram',     icone:'<path d="M21 4 2.5 11.2l5.4 1.6L18 6.6l-7.6 8 .3 5 2.9-3.7 4.6 3.4Z"/>' },
     site:     { cls:'cv-site', label:'Chat do site', icone:'<circle cx="12" cy="12" r="9"/>' },
   };
