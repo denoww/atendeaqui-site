@@ -8,7 +8,7 @@ imobiliária, loja e prestador de serviço. Dor comum: um número de WhatsApp s�
 várias pessoas respondendo, e nenhuma visão de quem está esperando.
 
 ## O que o produto faz
-- O app do atendente está publicado na App Store e na Play Store desde 11/08/2026 (ficha "atendeaqui") — ainda sem avaliações.
+- O app do atendente está na App Store (iPhone). No Android, a versão da Google Play está fora do ar por enquanto; o produto abre normalmente no navegador do celular.
 - Uma caixa de entrada única junta WhatsApp (quantos números quiser), chat do site e Telegram.
 - Um robô com base de conhecimento por setor responde o que é repetitivo (2ª via, horário, status).
 - Quando sai do roteiro, o robô passa para o humano COM O HISTÓRICO INTEIRO — o cliente não repete.
