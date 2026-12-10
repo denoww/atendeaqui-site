@@ -90,7 +90,7 @@ CAIXA = [
      "desde a madrugada.", ""),
     ("Abre no navegador — ou no app",
      "A caixa abre no navegador, inclusive no do celular. E quem prefere app tem o do atendente "
-     "na Google Play e na App Store.", ""),
+     "na App Store (o Android volta em breve à Google Play).", ""),
 ]
 
 ROBO = [
