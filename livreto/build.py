@@ -278,6 +278,8 @@ img{display:block;max-width:100%}
 .rev.vis{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rev{opacity:1;transform:none}html{scroll-behavior:auto}}
 
+.cta .contato-print{display:none}
+
 /* ======================= IMPRESSÃO / PDF =======================
    As três travas do playbook. Mexer aqui quebra o PDF em silêncio. */
 /* vídeo do livreto (o mesmo bloco do livreto do SeuCondomínio): 16:9 no desktop, 9:16 no celular,
@@ -305,6 +307,11 @@ img{display:block;max-width:100%}
   /* 3. só nas unidades atômicas — NUNCA por capítulo (gera página quase vazia) */
   .fc,.bp,.plano,.nao,.tile,.setor,.board,.check li{break-inside:avoid}
   .nav,.dl,.btns{display:none!important}
+  /* o botão do WhatsApp some no papel: sem esta linha o PDF sai sem contato nenhum */
+  .cta .contato-print{display:block!important;color:#fff;font-weight:600}
+  /* compacto e inteiro: com o respiro da tela, o contato caía sozinho na página seguinte */
+  .cta{break-inside:avoid;padding:28px 24px}
+  footer{padding:14px 24px!important;break-inside:avoid}
   .cap{padding:28px 0}
   .hero{padding-top:36px}
   .credo{padding:44px 24px}
@@ -444,6 +451,7 @@ def build():
   <h2 class="rev">{h2}</h2>
   <p class="rev">{p}</p>
   <div class="btns rev"><a class="btn btn-branco" href="{WA}">{wa_svg} Falar no WhatsApp</a></div>
+  <p class="contato-print"><a href="{WA}">WhatsApp {C.WA_LEGIVEL}</a> · <a href="{C.SITE}">www.atendeaqui.app</a></p>
 </section>'''
 
     dl = '''<section class="dl">
