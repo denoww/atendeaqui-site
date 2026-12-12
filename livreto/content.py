@@ -35,6 +35,10 @@ WA = "https://wa.me/" + (Path(__file__).parent.parent / ".whatsapp").read_text()
 WA_TXT = "?text=Ol%C3%A1%21%20Vi%20o%20livreto%20do%20atendeaqui%20e%20quero%20conhecer."
 SITE = "https://www.atendeaqui.app"
 
+# O mesmo número, legível, pra quem está com o PDF impresso na mão: "(62) 9304-3053".
+_tel = WA.rsplit("/", 1)[1][2:]   # sem o 55
+WA_LEGIVEL = f"({_tel[:2]}) {_tel[2:-4]}-{_tel[-4:]}"
+
 # ---------------------------------------------------------------- hero / credo
 HERO = {
     "eyebrow": "Livreto",
@@ -110,7 +114,7 @@ ROBO = [
 
 CRESCE = [
     ("Copiloto: a resposta já vem escrita",
-     "A IA lê a pergunta, procura na base de conhecimento **do setor** e escreve o rascunho. "
+     "A IA lê a pergunta, procura na base de conhecimento do setor e escreve o rascunho. "
      "Ela não inventa a partir da internet. Quem envia é sempre o atendente.", "IA"),
     ("O áudio de 3 minutos vira texto",
      "A transcrição aparece embaixo do player — dá pra ler no meio de uma reunião. E ela entra "
@@ -161,7 +165,7 @@ PRECO = [
     ("Equipe", "R$ 49", "por atendente/mês",
      "Preço único, do segundo atendente ao vigésimo. Você paga por quem responde — não por "
      "quanta gente te procura."),
-    ("Escala", "20+", "sob proposta",
+    ("Escala", "21+", "atendentes, sob proposta",
      "Preço por volume abaixo de R$ 49, vários setores e integração com o sistema que você já usa."),
 ]
 
