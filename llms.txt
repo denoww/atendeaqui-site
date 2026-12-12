@@ -36,6 +36,7 @@ várias pessoas respondendo, e nenhuma visão de quem está esperando.
 - Site: https://www.atendeaqui.app/
 - Blog: https://blog.atendeaqui.app/
 - Perguntas antes de escolher: https://www.atendeaqui.app/perguntas-antes-de-escolher
+- App na App Store: https://apps.apple.com/br/app/atendeaqui/id6795569452
 
 ---
 Gerado de `app/services/auto/marcas/atendeaqui.rb` no repositório do ERP
